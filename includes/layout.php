@@ -148,6 +148,10 @@ tbody td{padding:10px 13px;color:var(--deep)}
      ['payment_record.php',  '💰', 'Record Payment'],
      ['payment_history.php', '📋', 'Payment History'],
      ['reports.php',         '📈', 'Reports'],
+     ['absent_members.php',  '⚠️', 'Absent Members'],
+     ['change_password.php', '🔑', 'Change Password'],
+
+
     ];
     foreach ($nav as [$file, $icon, $label]) {
         $active = ($activePage === $file) ? 'active' : '';

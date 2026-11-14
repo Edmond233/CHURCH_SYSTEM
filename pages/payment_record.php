@@ -62,7 +62,7 @@ renderHeader('Record Payment', 'payment_record.php');
           <label>Payment Type *</label>
           <select name="payment_type" required>
             <option value="">-- Select Type --</option>
-            <?php foreach (['Tithe','Welfare Dues','Offering','Building Fund','Special Donation','Other'] as $t): ?>
+            <?php foreach (['Tithe','Welfare Dues','Offering','Building Fund','Special Contribution','Other'] as $t): ?>
               <option><?= $t ?></option>
             <?php endforeach; ?>
           </select>
